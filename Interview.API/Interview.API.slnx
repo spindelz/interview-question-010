@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Service.API/Service.API.csproj" />
+</Solution>

@@ -1,0 +1,51 @@
+# ==========================================
+# GitHub .gitignore for .NET & Angular Setup
+# ==========================================
+
+# -----------------
+# Frontend (Angular & Node)
+# -----------------
+node_modules/
+dist/
+dist-server/
+out-tsc/
+bazel-out/
+.angular/
+.npm/
+
+# -----------------
+# Backend (.NET)
+# -----------------
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+*.userprefs
+
+# -----------------
+# IDEs and Tools
+# -----------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+*.swp
+*.bak
+*.tmp
+
+# -----------------
+# OS Generated
+# -----------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
